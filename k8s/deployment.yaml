@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: results-service
-        image: ghcr.io/wanjiru-ngugi/buddy-build/results-service:sha-doesnotexist
+        image: ghcr.io/wanjiru-ngugi/buddy-build/results-service:sha-800b903
         ports:
         - containerPort: 8080
         readinessProbe:
